@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="mystyle.css">
+    <title>About Us</title>
+    <style>
+
+    </style>
+</head>
+<body>
+    <header>
+        <h1>About Our Company</h1> 
+    </header>
+
+    <button onclick="show()"><b>Show Secret</b></button>
+    <button onclick="hide()">Hide</button>
+    <p id="secret">
+        
+    </p>
+
+    <div id="about-section">
+    <div class="block"> 
+            <h2>Our Story</h2>
+            <p>
+                Welcome to our company! We are dedicated to providing the best service possible.
+                Founded in 2024, our team has grown to include experts in various fields.
+                We believe in innovation and customer satisfaction above all else.
+            </p>
+    </div>
+    <div class="block">
+       		<img src="https://www.diligent.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F33u1mixi%2Fproduction%2Fb99466f7b1b60f3aea931f59fb0410b43cac12ce-1080x720.jpg&w=2048&q=75" height="100%" width="85%" title="presentation"></img>
+    </div>
+    </div>
+  
+
+    <div class="card">  
+            <h2>Our Mission</h2>
+            <img src="https://depositphotos-blog.s3.eu-west-1.amazonaws.com/uploads/2017/07/Soothing-nature-backgrounds-2.jpg" height="80%" width="80%">
+            <p>
+                Our mission is to lead the industry with creative solutions and a focus on sustainable practices.
+                We strive to make a positive impact on our community and the world.
+            </p>
+    </div> 
+
+    <div class="card"> 
+            <a href="https://chillinrestaurant.com/contact/" target="_blank"><h2>Contact Us</h2></a>
+            <p>
+                You can reach us at info@example.com or call us at (123) 456-7890.
+            </p>
+    </div>  
+        
+
+    <footer>
+            <p>&copy; 2026 Simple About Us Page. All rights reserved.</p>
+    </footer>
+    <script>
+        function show(){
+           document.getElementById("secret").style.display="block"; 
+           document.getElementById("secret").innerText="You have found the secret code";
+           document.getElementById("secret").style.color="red";
+        }
+        function hide(){
+           document.getElementById("secret").style.display="none";
+        }
+
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,64 @@
+body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        header {
+            background-color: #210b90;
+            color: #fff;
+            padding: 1rem 0;
+            text-align: center;
+        }
+        h1 {
+            color:white;
+        }
+		
+        h2 {
+            color:purple;
+        }
+        #about-section {
+            display: flex;     /*allows block elements to be side by side*/
+            justify-content: center;
+            margin-top:10px;
+        }
+        .block{
+            width:500px;           
+            height:220px;         
+            padding:20px; 
+            
+       }
+	   /* FADE IN UP */
+		 @keyframes fadeInUp {
+		 from { opacity: 0; transform: translate3d(0, 20px, 0); }
+		 to { opacity: 1; transform: none; }
+		 }
+        .card {
+            box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2); /*shadow effect*/
+            width: 72%;
+            margin-left:150px;
+            padding:10px;
+            text-align: center;
+            margin-top:10px;
+			animation-name: fadeInUp;
+			animation-duration: 4s;
+			animation-timeline: view();
+         }
+        .card > p {  /*style for paragraphs inside the card class*/
+             padding:10px;
+             color:purple;
+        }
+         footer {
+            text-align: center;
+            padding: 1rem 0;
+            background-color: #3d0c71;
+            color: #fff;
+            bottom: 0;
+            width: 100%;
+        }
+        a:hover{
+            color:green;
+        }
+        p:first-letter{
+            font-size:36px;
+        }
+        
